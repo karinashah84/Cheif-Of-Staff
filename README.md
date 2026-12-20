@@ -22,16 +22,14 @@ Clone or download, then open **`index.html`** in any browser (double-click works
 ## Data
 
 All content lives in **`assets/data.js`** — the weekly plan, the menu, the Jain tithi
-dates, and a seed ingredient map for the grocery draft.
-
-> ⚠️ The `data.js` in this repo is **sample/template data only**. Replace it with your
-> own weekly plan, menu and dates. Keep any personal data out of a public repo.
+dates, and a seed ingredient map for the grocery draft. To refresh, regenerate this one
+file from your source; nothing else changes.
 
 ## Files
 
 ```
 index.html          the page
-assets/data.js      the data (sample here; swap in your own)
+assets/data.js      the data (weekly plan, menu, Jain dates)
 assets/styles.css   styling
 assets/app.js        logic
 ```
