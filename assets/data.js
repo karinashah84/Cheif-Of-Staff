@@ -81,7 +81,8 @@ window.ZARA = {
     { date: "2027-01-16", tithi: "Sud 8 (Posh)" },
     { date: "2027-01-21", tithi: "Sud 14 (Posh)" },
     { date: "2027-01-29", tithi: "Vad 8 (Posh)" },
-    { date: "2027-02-05", tithi: "Vad 14 (Posh)" }
+    { date: "2027-02-05", tithi: "Vad 14 (Posh)" },
+    { date: "2027-02-14", tithi: "Sud 8 (Maha)" }
   ],
 
   /* ---- The Rotating Menu (Full Menu tab) ------------------------- */
@@ -147,9 +148,12 @@ window.ZARA = {
     { cat: "dinner", name: "Sattu Paratha",                         jain: "N", prep: "" },
     { cat: "dinner", name: "Tofu Paratha",                          jain: "N", prep: "" },
     { cat: "dinner", name: "Peas Paratha",                          jain: "N", prep: "" },
+    { cat: "dinner", name: "Aloo Paratha",                          jain: "N", prep: "" },
     { cat: "dinner", name: "Raddish Paratha",                       jain: "N", prep: "" },
     { cat: "dinner", name: "Misal + Bread + Sprouts",               jain: "P", prep: "Soak 2 days prior" },
-    { cat: "dinner", name: "Tofu / Paneer Tikka (w/wo roti)",       jain: "P", prep: "" }
+    { cat: "dinner", name: "Tofu / Paneer Tikka (w/wo roti)",       jain: "P", prep: "" },
+    { cat: "dinner", name: "Subway Sandwich",                       jain: "N", prep: "" },
+    { cat: "dinner", name: "Veggie Sandwich",                       jain: "N", prep: "" }
   ],
 
   /* ---- Seed ingredient map for the grocery draft ------------------ */
