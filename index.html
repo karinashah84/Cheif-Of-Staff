@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Zara · Chief of Staff</title>
+  <link rel="stylesheet" href="assets/styles.css" />
+</head>
+<body>
+  <div class="app">
+    <aside class="sidebar">
+      <div class="brand">
+        <span class="mark">Zara</span>
+        <span class="sub">Chief of Staff</span>
+      </div>
+      <div class="brand-note">Karina&rsquo;s command center</div>
+
+      <nav class="nav">
+        <a data-sec="meals" class="active"><span class="ico">🍽️</span> Meals</a>
+
+        <div class="nav-sep">Coming next</div>
+        <a data-sec="brief" class="soon"><span class="ico">☀️</span> Daily Brief <span class="tag">soon</span></a>
+        <a data-sec="accountability" class="soon"><span class="ico">✓</span> Accountability <span class="tag">soon</span></a>
+        <a data-sec="finance" class="soon"><span class="ico">₹</span> Finance <span class="tag">soon</span></a>
+      </nav>
+
+      <div class="side-foot">
+        Synced <b id="synced-foot">—</b><br>
+        Ask Zara to refresh anytime.
+      </div>
+    </aside>
+
+    <main class="main" id="main-content"><!-- rendered by app.js --></main>
+  </div>
+
+  <script src="assets/data.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>
